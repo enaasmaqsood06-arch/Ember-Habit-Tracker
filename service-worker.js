@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "ember-shell-v1";
+const CACHE_NAME = "ember-shell-v2";
 
 const APP_FILES = [
   "./",
